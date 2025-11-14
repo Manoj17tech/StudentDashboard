@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Management Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Student Management Dashboard</h1>
+        <p>Add, Edit and Delete student details easily.</p>
+      </header>
+
+      <main class="main">
+        <!-- Form Section -->
+        <section class="card form-card">
+          <h2 id="formTitle">Add Student</h2>
+
+          <form id="studentForm">
+            <div class="form-group">
+              <label for="name">Student Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email ID</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter email address"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="course">Course</label>
+              <input
+                type="text"
+                id="course"
+                name="course"
+                placeholder="e.g. Python, MERN, Java"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter phone number"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn primary" id="submitBtn">
+              Add Student
+            </button>
+            <button
+              type="button"
+              class="btn cancel hidden"
+              id="cancelEditBtn"
+            >
+              Cancel Edit
+            </button>
+
+            <p id="formMessage" class="message"></p>
+          </form>
+        </section>
+
+        <!-- Table Section -->
+        <section class="card table-card">
+          <div class="table-header">
+            <h2>Students List</h2>
+            <button id="refreshBtn" class="btn secondary">Refresh</button>
+          </div>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Course</th>
+                  <th>Phone</th>
+                  <th>Added On</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="studentsTableBody">
+                <!-- Rows injected by JS -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
